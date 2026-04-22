@@ -1,23 +1,23 @@
 ## 📘 Exam‑Web Wiki
 
 ### 🚀 Getting Started
-- Home(Home)
-- Installation(Installation)
-- Quick Start(Quick-Start)
+- [[Home]]
+- [[Installation]]
+- [[Quick-Start|Quick Start]]
 
 ### 👤 User Guide
-- User Manual(User-Manual)
-- Web Interface(Web-Interface)
+- [[User-Manual|User Manual]]
+- [[Web-Interface|Web Interface]]
 
 ### 🧱 Technical Reference
-- Data Model(Data-Model)
-- Supported Formats(Supported-Formats)
-- Configuration(Configuration)
-- Logging(Logging)
+- [[Data-Model|Data Model]]
+- [[Supported-Formats|Supported Formats]]
+- [[Configuration]]
+- [[Logging]]
 
 ### ❓ Help
-- FAQ(FAQ)
+- [[FAQ]]
 
 ### 🛣️ Project
-- Roadmap(Roadmap)
-- Contributing(Contributing)
+- [[Roadmap]]
+- [[Contributing]]
